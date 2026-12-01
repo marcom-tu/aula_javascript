@@ -43,3 +43,31 @@ Comentario com varias linhas
     &&  // E
     ||  // OU
     !   // NEGAÇÃO
+
+// IF
+const idade = 15;
+let permissao = idade == 10;
+if(permissao){
+    console.log("Acesso permitido!");
+}else{
+    console.log("Acesso negado! Menor de idade.");
+}
+
+// SWITCH CASE
+const plano = "pro";
+switch (plano){
+    case "basico":
+        console.log("Acesso a filmes em SD.");
+    break;
+    case "pro":
+        console.log("Acesso a filmes em Full HD.");
+    break;
+    default:
+        console.log("Plano inválido.");
+    break;
+}
+
+// OPERADOR TERNARIO
+const saldo = 100;
+const statusConta = saldo >= 0 ? "Positivo" : "Negativo";
+console.log(statusConta);
