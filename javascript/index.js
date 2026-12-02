@@ -71,3 +71,37 @@ switch (plano){
 const saldo = 100;
 const statusConta = saldo >= 0 ? "Positivo" : "Negativo";
 console.log(statusConta);
+
+// FOR
+for(let i = 1; i <= 5; i++){
+    console.log("Loop")
+}
+
+// WHILE
+let energia = 3;
+while(energia > 0){
+    console.log("Atacando! Energia Restante: "+energia);
+    energia-- ;
+}
+console.log("Sem energia para atacar.");
+
+// DO WHILE
+let numero = 10;
+do{
+    console.log("Número: " + numero);
+    numero++;
+}while(numero < 5);
+
+// FUNÇÃO
+    // SEM RETURN;
+function saudar(nome){
+    console.log("Olá, "+nome+"! Seja bem-vindo.");
+}
+saudar("Ana");
+saudar("Lucas");
+    // COM RETURN
+function calcularDesconto(valor,desconto = 10){
+    return valor - (valor * desconto / 100);
+}
+console.log(calcularDesconto(100));
+console.log(calcularDesconto(100 , 25));
