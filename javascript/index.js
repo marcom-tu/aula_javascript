@@ -105,3 +105,33 @@ function calcularDesconto(valor,desconto = 10){
 }
 console.log(calcularDesconto(100));
 console.log(calcularDesconto(100 , 25));
+// EXPRESSÃO DE FUNÇÃO
+const multiplicar = function(a,b){
+    return a * b;
+}
+console.log(multiplicar(5,10));
+// ARROW FUNCTION
+    // ARROW FUNCTION COM MAIS DE UMA LINHA
+    const somar = (a,b) => {
+        const resultado = a + b;
+        return resultado;
+    }
+    console.log(somar(5,10));
+    // ARROW FUNCTION COM UMA LINHA
+    const dividir = (a,b) => a / b;
+    console.log(dividir(10,2));
+
+// ARRAYS
+const frutas = ["maçã","banana", "uva", "manga"];
+console.log(frutas[0]);     // Maçã
+console.log(frutas[2]);     // Uva
+console.log(frutas.length); // 4
+console.log(frutas.sort()); // Ordena
+console.log(frutas.sort(a,b) => b - a); // Ordena em ordem decrescente
+console.log(frutas.includes("banana")); // TRUE
+console.log(frutas.indexOf("manga")); // 3
+console.log(frutas.indexOf("abacaxi")); // -1 (Não encontrado)
+
+frutas[1] = "morango";      // Substitui banana por morango
+
+// 
