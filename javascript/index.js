@@ -131,7 +131,18 @@ console.log(frutas.sort(a,b) => b - a); // Ordena em ordem decrescente
 console.log(frutas.includes("banana")); // TRUE
 console.log(frutas.indexOf("manga")); // 3
 console.log(frutas.indexOf("abacaxi")); // -1 (Não encontrado)
-
 frutas[1] = "morango";      // Substitui banana por morango
+    // Itens de ARRAYs
+    frutas.push("Pera")     // Adiciona item no final
+    frutas.pop()            // Remove ultimo item
+    frutas.unshift("Kiwi")  // Adiciona item no inicio
+    frutas.shift()          // Remove o primeiro item
+    //
 
-// 
+// ARRAYS Matrizes
+const matriz = [
+    [1,2,3],
+    [4,5]
+]
+matriz[1][1]="3";
+console.log(matriz[1][1]);
